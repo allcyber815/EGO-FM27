@@ -1,5 +1,7 @@
 # Extended Graphics Options (EGO) — FM27
 
+[English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md)
+
 EGO extends the native Football Manager 27 graphics preferences with advanced graphics and performance controls. This repository contains **binary releases only**, not source code or game files.
 
 ## Installation
