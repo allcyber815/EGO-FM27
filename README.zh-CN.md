@@ -1,6 +1,6 @@
 # Extended Graphics Options (EGO) — FM27
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md)
+[English](README.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md)
 
 EGO 扩展《Football Manager 27》的原生图形设置，提供更丰富的图形与性能控制选项。本仓库**仅提供二进制发布版本**，不包含源代码或游戏文件。
 
