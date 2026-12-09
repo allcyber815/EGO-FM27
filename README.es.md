@@ -66,7 +66,7 @@ Los usuarios de EGO normalmente pueden actualizar automáticamente. Si un actual
 ## Compatibilidad
 
 - **Plataforma:** Windows x64; probado en Steam y Windows Game Pass.
-- **Entorno de referencia:** FM 27.1.1+2511875 (compilación de Steam 26797085), BepInEx 6.0.0-be.793. También se ha probado el paquete de Windows Game Pass 0.9.2562.0.
+- **Entorno de referencia:** FM 27.2.0+2531741 (compilación de Steam 27154886), BepInEx 6.0.0-be.793; paquete de PC Game Pass 0.9.2667.0. Compatibilidad sin conexión comprobada en ambas plataformas; inicio de Game Pass comprobado con EGO y su actualizador, sin ASO. La validación completa durante partidos de v0.9.5 sigue pendiente. Consulta las notas de v0.9.5 para conocer los problemas de compatibilidad al iniciar.
 - **Otras compilaciones:** la compatibilidad se comprueba por función. Las funciones nativas no compatibles pueden quedar deshabilitadas individualmente sin desactivar todo el mod.
 - **Idiomas de la interfaz del mod (v0.9.0):** inglés y coreano. Las páginas de presentación están disponibles también en chino simplificado y español.
 
