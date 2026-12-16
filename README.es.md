@@ -6,9 +6,9 @@
 
 EGO añade opciones avanzadas de gráficos, rendimiento, cámara y reproducción directamente a las preferencias originales de FM27. Ajusta la imagen del partido a tu gusto, compara configuraciones gráficas sin perder de vista el terreno de juego y amplía los controles de cámara y velocidad del juego.
 
-[**Descargar la última versión**](https://github.com/allcyber815/EGO-FM27/releases/latest) · [Historial de versiones](https://github.com/allcyber815/EGO-FM27/releases)
+[**Descargar v0.9.7 (ZIP)**](https://github.com/allcyber815/EGO-FM27/releases/download/v0.9.7/EGO-FM27-v0.9.7.zip) · [Última versión](https://github.com/allcyber815/EGO-FM27/releases/latest) · [Historial de versiones](https://github.com/allcyber815/EGO-FM27/releases)
 
-Windows x64 · Steam y PC Game Pass · Requiere BepInEx IL2CPP
+Windows x64 · FM27 27.2.1 · Steam y PC Game Pass · Requiere BepInEx IL2CPP
 
 ![Vista previa en directo de EGO con los ajustes gráficos al lado del partido en 3D](assets/screenshots/live-preview.webp)
 
@@ -16,7 +16,7 @@ Windows x64 · Steam y PC Game Pass · Requiere BepInEx IL2CPP
 
 ## Gráficos y rendimiento
 
-La ventana de EGO organiza los ajustes en nueve categorías, ofrece ayuda para las opciones avanzadas y muestra sus valores o estados efectivos cuando están disponibles.
+La ventana de EGO agrupa los ajustes relacionados, ofrece ayuda para las opciones avanzadas y muestra sus valores o estados efectivos cuando están disponibles.
 
 - **Frecuencia de imagen y renderizado:** límites de FPS independientes dentro y fuera del partido, entrada directa de 1–1000 FPS, sincronización vertical, escala de renderizado, FSR 1, antialiasing, filtrado de texturas y LOD.
 - **Iluminación y sombras:** luces adicionales, resolución de mapas de sombras, distancia y cascadas de sombras, sombras suaves, Umbra e iluminación global (GI).
@@ -29,7 +29,13 @@ La ventana de EGO organiza los ajustes en nueve categorías, ofrece ayuda para l
 
 **Dos modos de ventana:** usa la vista ampliada para explorar los ajustes o la vista previa en directo para mantener visible el terreno de juego. Recuerda tus ajustes gráficos ampliados y alterna entre la configuración anterior y la modificada para realizar una comparación A/B. Restablece una categoría o todos los ajustes gráficos ampliados sin restablecer las preferencias gráficas nativas. El juego base, el estadio y los ajustes del mod se excluyen de la comparación A/B.
 
-**Nota sobre rendimiento:** un límite de FPS no garantiza alcanzar esa frecuencia. Los resultados dependen del hardware, la escena y los ajustes. Los cambios del estadio requieren los recursos nativos correspondientes. EGO también incluye una opción de informes de errores que se aplica al reiniciar, desactivada de forma predeterminada en instalaciones nuevas y actualizaciones sin elección guardada. Desactivar los informes automáticos de Backtrace puede reducir los tirones al reanudarse el partido; se conservan los registros normales y los informes existentes.
+**Nota sobre rendimiento:** un límite de FPS no garantiza alcanzar esa frecuencia. Los resultados dependen del hardware, la escena y los ajustes. Los cambios del estadio requieren los recursos nativos correspondientes.
+
+### Informes de errores y caídas puntuales de FPS
+
+En **Opciones gráficas EGO → Opciones del juego base → Informes de errores**, selecciona **Desactivado (reiniciar)** y reinicia FM. Así, el juego omite el inicio del sistema de informes automáticos de Backtrace y el registro de sus eventos de diagnóstico. Si la gestión de informes repetidos u otras tareas de Backtrace contribuyen a los tirones, desactivarlo puede aliviar las caídas puntuales de FPS al reanudarse el partido tras una falta o un balón fuera, o al cambiar de pantalla. No garantiza un aumento de los FPS medios ni resuelve tirones debidos a otras causas.
+
+Si no hay una elección guardada, EGO desactiva esta opción de forma predeterminada. Se conservan los registros habituales de EGO y BepInEx y los archivos de informes existentes. No afecta a otros datos de telemetría ni a los volcados del sistema operativo. Para volver a usar Backtrace al diagnosticar un problema, selecciona **Valor del juego** y reinicia FM.
 
 ## Cámara y reproducción del partido
 
@@ -49,7 +55,7 @@ Activa las opciones de límites de cámara, cámara libre y velocidad entre juga
 1. Cierra Football Manager 27 por completo.
 2. Si aún no lo tienes, instala por separado un cargador **BepInEx IL2CPP** compatible. EGO no incluye BepInEx.
 3. Descarga el ZIP de la [última versión](https://github.com/allcyber815/EGO-FM27/releases/latest) y extráelo en la carpeta de instalación del juego que contiene `fm.exe`. Combina los directorios `BepInEx` existentes; no copies el propio ZIP en `plugins`.
-4. Inicia FM normalmente. Abre **EGO Graphics Options** desde las preferencias gráficas del juego o en Miscellaneous (otros ajustes) de las preferencias durante el partido.
+4. Inicia FM normalmente. Abre EGO junto a **Calidad gráfica** en los **ajustes rápidos**, desde las preferencias gráficas o en **Otros ajustes** de las preferencias durante el partido.
 
 El ZIP contiene el plugin principal y su actualizador:
 
@@ -65,10 +71,10 @@ Los usuarios de EGO normalmente pueden actualizar automáticamente. Si un actual
 
 ## Compatibilidad
 
-- **Plataforma:** Windows x64; probado en Steam y Windows Game Pass.
-- **Entorno de referencia:** FM 27.2.0+2531741 (compilación de Steam 27154886), BepInEx 6.0.0-be.793; paquete de PC Game Pass 0.9.2667.0. Compatibilidad sin conexión comprobada en ambas plataformas; inicio de Game Pass comprobado con EGO y su actualizador. El problema de inicio anterior se resolvió mediante una actualización de compatibilidad de ASO, según confirmó el responsable del proyecto. La validación completa durante partidos de v0.9.5 sigue pendiente.
-- **Otras compilaciones:** la compatibilidad se comprueba por función. Las funciones nativas no compatibles pueden quedar deshabilitadas individualmente sin desactivar todo el mod.
-- **Idiomas de la interfaz del mod (v0.9.0):** inglés y coreano. Las páginas de presentación están disponibles también en chino simplificado y español.
+- **Plataformas:** Windows x64, Steam y PC Game Pass.
+- **Alcance de la verificación de v0.9.7:** FM27 27.2.1+2536568 con BepInEx IL2CPP 6.0.0-be.793. Las comprobaciones de compatibilidad sin ejecutar el juego se superaron con los archivos instalados de ambas plataformas, incluidos los controles generales de repetición, la vía rápida de AO de las gradas y la residencia de texturas locales. En esta versión no se midió cómo funcionan esas opciones durante un partido ni los cambios de FPS.
+- **Otras versiones:** EGO localiza los métodos que necesita cada función en el juego instalado. Si no se puede comprobar un requisito en otra versión, solo la función afectada vuelve al comportamiento original del juego.
+- **Idiomas de la interfaz de EGO:** inglés, coreano, chino simplificado y español, incluido el de Latinoamérica.
 
 EGO no sustituye los recursos originales del juego. La disponibilidad de las funciones depende de la compilación, el cargador y el contexto del partido.
 

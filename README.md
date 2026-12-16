@@ -6,9 +6,9 @@
 
 EGO adds advanced graphics, performance, camera and playback options directly to FM27's existing preferences. Tune the match visuals to your liking, compare graphics settings while keeping the pitch visible, and extend the game's camera and speed controls.
 
-[**Download the latest release**](https://github.com/allcyber815/EGO-FM27/releases/latest) · [Release history](https://github.com/allcyber815/EGO-FM27/releases)
+[**Download v0.9.7 (ZIP)**](https://github.com/allcyber815/EGO-FM27/releases/download/v0.9.7/EGO-FM27-v0.9.7.zip) · [Latest release](https://github.com/allcyber815/EGO-FM27/releases/latest) · [Release history](https://github.com/allcyber815/EGO-FM27/releases)
 
-Windows x64 · Steam and PC Game Pass · BepInEx IL2CPP required
+Windows x64 · FM27 27.2.1 · Steam and PC Game Pass · BepInEx IL2CPP required
 
 ![EGO live preview with graphics settings open beside the 3D match](assets/screenshots/live-preview.webp)
 
@@ -16,7 +16,7 @@ Windows x64 · Steam and PC Game Pass · BepInEx IL2CPP required
 
 ## Graphics and performance
 
-The dedicated EGO window groups settings into nine categories, with help for advanced options and readbacks of active settings where available.
+The dedicated EGO window groups related settings, with help for advanced options and readbacks of active settings where available.
 
 - **Frame rate and rendering:** independent match and outside-match FPS limits, custom caps from 1–1000 FPS, VSync, render scale, FSR 1, anti-aliasing, texture filtering and LOD.
 - **Lighting and shadows:** additional-light controls, shadow-map resolution, shadow distance and cascades, soft shadows, Umbra and global illumination (GI) adjustments.
@@ -29,7 +29,13 @@ The dedicated EGO window groups settings into nine categories, with help for adv
 
 **Two ways to work:** use the expanded window to browse settings, or switch to Live preview to keep the pitch visible. Remember your extended graphics settings and switch between them and the modified settings for an A/B comparison. Reset individual categories or all extended graphics options without resetting native graphics preferences. Base game, stadium and mod settings are excluded from A/B comparison.
 
-**Performance note:** the FPS cap is a limit, not a promised frame rate. Results depend on hardware, scene and settings. Stadium changes depend on the available native resources. EGO also provides a restart-only Crash reporting option, off by default for new installs and upgrades without a saved choice. Disabling automatic Backtrace reporting may reduce match-resumption stutter; normal logs and existing reports are retained.
+**Performance note:** the FPS cap is a limit, not a promised frame rate. Results depend on hardware, scene and settings. Stadium changes depend on the available native resources.
+
+### Crash reporting and brief frame drops
+
+In **EGO Graphics Options → Base game options → Crash reporting**, select **Off (restart)** and restart FM. This skips FM's automatic Backtrace reporter startup and diagnostic event registration. If repeated reports or other Backtrace work are contributing to brief frame drops, turning it off may help when play resumes after the ball goes out or a foul, or when changing screens. It does not guarantee higher average FPS or fix stutter from other causes.
+
+Off is the EGO default when no choice has been saved. EGO and BepInEx logs, as well as existing report files, are kept. Unrelated telemetry and operating-system crash dumps are unaffected. To restore Backtrace for troubleshooting, select **Game default** and restart FM.
 
 ## Match camera and playback
 
@@ -49,7 +55,7 @@ Enable the optional camera limits, Free Camera and between-highlights extension 
 1. Close Football Manager 27 completely.
 2. Install a compatible **BepInEx IL2CPP** loader separately if you have not already done so. BepInEx is not included in EGO.
 3. Download the ZIP from the [latest release](https://github.com/allcyber815/EGO-FM27/releases/latest) and extract it into the game installation folder containing `fm.exe`. Merge the existing `BepInEx` directories; do not put the ZIP itself in `plugins`.
-4. Start FM normally. Open **EGO Graphics Options** from the game's graphics preferences or from **Miscellaneous** in the in-match preferences.
+4. Start FM normally. Open EGO beside **Graphics Quality** in **Quick Preferences**, from the main graphics preferences, or from **Miscellaneous** in the in-match preferences.
 
 The ZIP contains the main plugin and its updater:
 
@@ -65,10 +71,10 @@ Existing EGO users can normally update automatically. If an older updater reject
 
 ## Compatibility
 
-- **Platform:** Windows x64; Steam and Windows Game Pass have been tested.
-- **Reference environment:** FM 27.2.0+2531741 (Steam build 27154886), BepInEx 6.0.0-be.793; PC Game Pass package 0.9.2667.0. Offline compatibility verified on both; Game Pass startup verified with EGO and updater. The earlier Game Pass startup issue was resolved by an ASO compatibility update, as confirmed by the project maintainer. Full match validation of v0.9.5 remains pending.
-- **Other builds:** compatibility is checked per feature. Unsupported native features may be unavailable without disabling the entire mod.
-- **Mod UI languages (v0.9.0):** English and Korean. The introduction pages are also available in Chinese and Spanish.
+- **Platforms:** Windows x64, Steam and PC Game Pass.
+- **Verified in v0.9.7:** FM27 27.2.1+2536568 with BepInEx IL2CPP 6.0.0-be.793. Offline compatibility checks passed on the installed files from both stores, including general replay controls, the stadium stand AO fast path and local texture residency. Their behavior in played matches and any FPS changes were not measured for this release.
+- **Other builds:** EGO locates the current game methods each feature needs. If a required part cannot be verified on a different build, only the affected feature falls back.
+- **EGO interface languages:** English, Korean, Simplified Chinese and Spanish, including Latin American Spanish.
 
 EGO does not replace original game assets. Feature availability depends on the game build, loader and match context.
 
